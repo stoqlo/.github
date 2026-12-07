@@ -1,0 +1,56 @@
+name: "Research & RFC / Исследование"
+description: "Research or architecture proposal / Исследование или архитектурное предложение"
+title: "[RFC] "
+body:
+  - type: textarea
+    id: context
+    attributes:
+      label: "Context / Контекст"
+    validations:
+      required: true
+
+  - type: textarea
+    id: objective
+    attributes:
+      label: "Objective / Цель"
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: "Proposal / Предложение"
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: "Alternatives / Альтернативные решения"
+
+  - type: textarea
+    id: architecture
+    attributes:
+      label: "Architecture impact / Влияние на архитектуру"
+
+  - type: textarea
+    id: cost
+    attributes:
+      label: "Cost and resources / Стоимость и ресурсы"
+
+  - type: textarea
+    id: security
+    attributes:
+      label: "Security and licensing / Безопасность и лицензирование"
+
+  - type: textarea
+    id: criteria
+    attributes:
+      label: "Decision criteria / Критерии выбора"
+    validations:
+      required: true
+
+  - type: textarea
+    id: references
+    attributes:
+      label: "References / Источники"

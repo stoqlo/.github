@@ -1,0 +1,61 @@
+name: "Feature Request / Новая функция"
+description: "Propose a new feature / Предложить функциональность"
+title: "[FEATURE] "
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: "Problem / Проблема"
+      description: "What problem should we solve? / Какую проблему решаем?"
+    validations:
+      required: true
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: "Proposed solution / Предлагаемое решение"
+    validations:
+      required: true
+
+  - type: textarea
+    id: value
+    attributes:
+      label: "Business value / Польза для бизнеса"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: "Area / Область"
+      options:
+        - Frontend
+        - Backend
+        - Mobile
+        - Desktop
+        - Infrastructure
+        - AI & Automation
+        - API & Integrations
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: "Acceptance criteria / Критерии готовности"
+      placeholder: |
+        - [ ] Criterion 1
+        - [ ] Criterion 2
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: "Alternatives / Альтернативы"
+
+  - type: textarea
+    id: context
+    attributes:
+      label: "Additional context / Дополнительная информация"

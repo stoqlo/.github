@@ -1,0 +1,86 @@
+name: "Engineering Task / Инженерная задача"
+description: "Plan engineering work / Запланировать техническую работу"
+title: "[TASK] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use private repositories for confidential work.
+        Закрытые задачи создавайте в приватных репозиториях.
+
+  - type: textarea
+    id: objective
+    attributes:
+      label: "Objective / Цель"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: priority
+    attributes:
+      label: "Requested priority / Предлагаемый приоритет"
+      options:
+        - "P0 - Critical"
+        - "P1 - High"
+        - "P2 - Medium"
+        - "P3 - Low"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: component
+    attributes:
+      label: "Component / Компонент"
+      options:
+        - Backend
+        - Frontend
+        - Fullstack
+        - Infrastructure
+        - Database
+        - Security
+        - CI/CD
+        - AI Agents
+        - Integration
+        - Design System
+        - Documentation
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: scope
+    attributes:
+      label: "Scope of work / Объём работ"
+      placeholder: |
+        - [ ] Task 1
+        - [ ] Task 2
+    validations:
+      required: true
+
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: "Acceptance criteria / Критерии готовности"
+    validations:
+      required: true
+
+  - type: textarea
+    id: dependencies
+    attributes:
+      label: "Dependencies / Зависимости"
+
+  - type: textarea
+    id: risks
+    attributes:
+      label: "Risks and rollback / Риски и откат"
+
+  - type: dropdown
+    id: execution
+    attributes:
+      label: "Execution mode / Способ выполнения"
+      options:
+        - Human
+        - AI-assisted
+        - AI agent with human approval
+    validations:
+      required: true

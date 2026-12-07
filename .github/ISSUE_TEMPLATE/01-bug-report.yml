@@ -1,0 +1,80 @@
+name: "Bug Report / Ошибка"
+description: "Report a software defect / Сообщить об ошибке"
+title: "[BUG] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not include secrets or confidential information.
+        Не публикуйте секреты и конфиденциальную информацию.
+
+  - type: textarea
+    id: description
+    attributes:
+      label: "Description / Описание"
+      description: "What happened? / Что произошло?"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: severity
+    attributes:
+      label: "Severity / Критичность"
+      options:
+        - "Critical / Критическая"
+        - "High / Высокая"
+        - "Medium / Средняя"
+        - "Low / Низкая"
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: "Steps to reproduce / Шаги воспроизведения"
+      placeholder: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: "Expected behavior / Ожидаемое поведение"
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: "Actual behavior / Фактическое поведение"
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: "Version / Версия"
+
+  - type: input
+    id: environment
+    attributes:
+      label: "Environment / Окружение"
+      placeholder: "OS, browser, runtime"
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: "Logs and screenshots / Логи и скриншоты"
+
+  - type: checkboxes
+    id: confirmation
+    attributes:
+      label: "Confirmation / Подтверждение"
+      options:
+        - label: "I removed sensitive data / Закрытые данные удалены"
+          required: true
+        - label: "This is not a security vulnerability / Это не уязвимость безопасности"
+          required: true

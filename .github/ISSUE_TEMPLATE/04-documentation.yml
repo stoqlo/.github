@@ -1,0 +1,57 @@
+name: "Documentation / Документация"
+description: "Improve documentation / Улучшить документацию"
+title: "[DOCS] "
+body:
+  - type: dropdown
+    id: category
+    attributes:
+      label: "Category / Категория"
+      options:
+        - README
+        - Architecture
+        - API Documentation
+        - User Guide
+        - Runbook
+        - Roadmap
+        - Translation
+        - Other
+    validations:
+      required: true
+
+  - type: input
+    id: location
+    attributes:
+      label: "Document path / Путь к документу"
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: "Description / Описание"
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposed
+    attributes:
+      label: "Proposed changes / Предлагаемые изменения"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: language
+    attributes:
+      label: "Language / Язык"
+      options:
+        - English and Russian
+        - English
+        - Russian
+      default: 0
+
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: "Acceptance criteria / Критерии готовности"
+      value: |
+        - [ ] Content is accurate / Содержание актуально
+        - [ ] EN/RU versions synchronized / Переводы синхронизированы
+        - [ ] Links verified / Ссылки проверены
