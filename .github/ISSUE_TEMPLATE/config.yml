@@ -1,14 +1,14 @@
 blank_issues_enabled: false
 
 contact_links:
-  - name: "Security / Безопасность"
+  - name: "Безопасность / Security"
     url: https://github.com/stoqlo/.github/blob/main/SECURITY.md
-    about: "Report vulnerabilities privately / Сообщайте об уязвимостях конфиденциально"
+    about: "Сообщайте об уязвимостях конфиденциально / Report vulnerabilities privately"
 
-  - name: "Support / Поддержка"
+  - name: "Поддержка / Support"
     url: https://github.com/stoqlo/.github/blob/main/SUPPORT.md
-    about: "Read support guidelines / Правила получения поддержки"
+    about: "Правила получения поддержки / Read support guidelines"
 
-  - name: "Contributing / Участие в разработке"
+  - name: "Участие в разработке / Contributing"
     url: https://github.com/stoqlo/.github/blob/main/CONTRIBUTING.md
-    about: "Read engineering guidelines / Инженерные стандарты"
+    about: "Инженерные стандарты / Read engineering guidelines"

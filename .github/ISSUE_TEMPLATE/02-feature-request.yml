@@ -1,61 +1,66 @@
-name: "Feature Request / Новая функция"
-description: "Propose a new feature / Предложить функциональность"
+name: "Новая функция / Feature Request"
+description: "Предложить функциональность / Propose a new feature"
 title: "[FEATURE] "
 body:
+  - type: markdown
+    attributes:
+      value: |
+        Заголовок и текст задачи заполняйте по-русски. Технические идентификаторы сохраняйте.
+
   - type: textarea
     id: problem
     attributes:
-      label: "Problem / Проблема"
-      description: "What problem should we solve? / Какую проблему решаем?"
+      label: "Проблема / Problem"
+      description: "Какую проблему решаем? / What problem should we solve?"
     validations:
       required: true
 
   - type: textarea
     id: solution
     attributes:
-      label: "Proposed solution / Предлагаемое решение"
+      label: "Предлагаемое решение / Proposed solution"
     validations:
       required: true
 
   - type: textarea
     id: value
     attributes:
-      label: "Business value / Польза для бизнеса"
+      label: "Польза для бизнеса / Business value"
     validations:
       required: true
 
   - type: dropdown
     id: area
     attributes:
-      label: "Area / Область"
+      label: "Область / Area"
       options:
-        - Frontend
-        - Backend
-        - Mobile
-        - Desktop
-        - Infrastructure
-        - AI & Automation
-        - API & Integrations
-        - Other
+        - Клиентский интерфейс
+        - Серверная часть
+        - Мобильные приложения
+        - Настольные приложения
+        - Инфраструктура
+        - ИИ и автоматизация
+        - API и интеграции
+        - Другое
     validations:
       required: true
 
   - type: textarea
     id: acceptance
     attributes:
-      label: "Acceptance criteria / Критерии готовности"
+      label: "Критерии готовности / Acceptance criteria"
       placeholder: |
-        - [ ] Criterion 1
-        - [ ] Criterion 2
+        - [ ] Критерий 1
+        - [ ] Критерий 2
     validations:
       required: true
 
   - type: textarea
     id: alternatives
     attributes:
-      label: "Alternatives / Альтернативы"
+      label: "Альтернативы / Alternatives"
 
   - type: textarea
     id: context
     attributes:
-      label: "Additional context / Дополнительная информация"
+      label: "Дополнительная информация / Additional context"

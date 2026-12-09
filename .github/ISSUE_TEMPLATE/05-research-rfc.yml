@@ -1,56 +1,61 @@
-name: "Research & RFC / Исследование"
-description: "Research or architecture proposal / Исследование или архитектурное предложение"
+name: "Исследование / Research & RFC"
+description: "Исследование или архитектурное предложение / Research or architecture proposal"
 title: "[RFC] "
 body:
+  - type: markdown
+    attributes:
+      value: |
+        Заголовок и текст задачи заполняйте по-русски. Технические идентификаторы сохраняйте.
+
   - type: textarea
     id: context
     attributes:
-      label: "Context / Контекст"
+      label: "Контекст / Context"
     validations:
       required: true
 
   - type: textarea
     id: objective
     attributes:
-      label: "Objective / Цель"
+      label: "Цель / Objective"
     validations:
       required: true
 
   - type: textarea
     id: proposal
     attributes:
-      label: "Proposal / Предложение"
+      label: "Предложение / Proposal"
     validations:
       required: true
 
   - type: textarea
     id: alternatives
     attributes:
-      label: "Alternatives / Альтернативные решения"
+      label: "Альтернативные решения / Alternatives"
 
   - type: textarea
     id: architecture
     attributes:
-      label: "Architecture impact / Влияние на архитектуру"
+      label: "Влияние на архитектуру / Architecture impact"
 
   - type: textarea
     id: cost
     attributes:
-      label: "Cost and resources / Стоимость и ресурсы"
+      label: "Стоимость и ресурсы / Cost and resources"
 
   - type: textarea
     id: security
     attributes:
-      label: "Security and licensing / Безопасность и лицензирование"
+      label: "Безопасность и лицензирование / Security and licensing"
 
   - type: textarea
     id: criteria
     attributes:
-      label: "Decision criteria / Критерии выбора"
+      label: "Критерии выбора / Decision criteria"
     validations:
       required: true
 
   - type: textarea
     id: references
     attributes:
-      label: "References / Источники"
+      label: "Источники / References"
