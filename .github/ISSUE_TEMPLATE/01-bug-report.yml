@@ -1,7 +1,12 @@
-name: "Bug Report / Ошибка"
-description: "Report a software defect / Сообщить об ошибке"
+name: "Ошибка / Bug Report"
+description: "Сообщить об ошибке / Report a software defect"
 title: "[BUG] "
 body:
+  - type: markdown
+    attributes:
+      value: |
+        Заголовок и текст задачи заполняйте по-русски. Технические идентификаторы сохраняйте.
+
   - type: markdown
     attributes:
       value: |
@@ -11,27 +16,27 @@ body:
   - type: textarea
     id: description
     attributes:
-      label: "Description / Описание"
-      description: "What happened? / Что произошло?"
+      label: "Описание / Description"
+      description: "Что произошло? / What happened?"
     validations:
       required: true
 
   - type: dropdown
     id: severity
     attributes:
-      label: "Severity / Критичность"
+      label: "Критичность / Severity"
       options:
-        - "Critical / Критическая"
-        - "High / Высокая"
-        - "Medium / Средняя"
-        - "Low / Низкая"
+        - "Критическая / Critical"
+        - "Высокая / High"
+        - "Средняя / Medium"
+        - "Низкая / Low"
     validations:
       required: true
 
   - type: textarea
     id: reproduction
     attributes:
-      label: "Steps to reproduce / Шаги воспроизведения"
+      label: "Шаги воспроизведения / Steps to reproduce"
       placeholder: |
         1.
         2.
@@ -42,39 +47,39 @@ body:
   - type: textarea
     id: expected
     attributes:
-      label: "Expected behavior / Ожидаемое поведение"
+      label: "Ожидаемое поведение / Expected behavior"
     validations:
       required: true
 
   - type: textarea
     id: actual
     attributes:
-      label: "Actual behavior / Фактическое поведение"
+      label: "Фактическое поведение / Actual behavior"
     validations:
       required: true
 
   - type: input
     id: version
     attributes:
-      label: "Version / Версия"
+      label: "Версия / Version"
 
   - type: input
     id: environment
     attributes:
-      label: "Environment / Окружение"
-      placeholder: "OS, browser, runtime"
+      label: "Окружение / Environment"
+      placeholder: "ОС, браузер, среда исполнения"
 
   - type: textarea
     id: logs
     attributes:
-      label: "Logs and screenshots / Логи и скриншоты"
+      label: "Логи и скриншоты / Logs and screenshots"
 
   - type: checkboxes
     id: confirmation
     attributes:
-      label: "Confirmation / Подтверждение"
+      label: "Подтверждение / Confirmation"
       options:
-        - label: "I removed sensitive data / Закрытые данные удалены"
+        - label: "Закрытые данные удалены / I removed sensitive data"
           required: true
-        - label: "This is not a security vulnerability / Это не уязвимость безопасности"
+        - label: "Это не уязвимость безопасности / This is not a security vulnerability"
           required: true

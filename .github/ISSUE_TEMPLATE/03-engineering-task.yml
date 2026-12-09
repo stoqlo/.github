@@ -1,7 +1,12 @@
-name: "Engineering Task / Инженерная задача"
-description: "Plan engineering work / Запланировать техническую работу"
+name: "Инженерная задача / Engineering Task"
+description: "Запланировать техническую работу / Plan engineering work"
 title: "[TASK] "
 body:
+  - type: markdown
+    attributes:
+      value: |
+        Заголовок и текст задачи заполняйте по-русски. Технические идентификаторы сохраняйте.
+
   - type: markdown
     attributes:
       value: |
@@ -11,76 +16,76 @@ body:
   - type: textarea
     id: objective
     attributes:
-      label: "Objective / Цель"
+      label: "Цель / Objective"
     validations:
       required: true
 
   - type: dropdown
     id: priority
     attributes:
-      label: "Requested priority / Предлагаемый приоритет"
+      label: "Предлагаемый приоритет / Requested priority"
       options:
-        - "P0 - Critical"
-        - "P1 - High"
-        - "P2 - Medium"
-        - "P3 - Low"
+        - "P0 — Блокер запуска"
+        - "P1 — Важно"
+        - "P2 — Дополнительно"
+        - "P3 — Долгосрочно"
     validations:
       required: true
 
   - type: dropdown
     id: component
     attributes:
-      label: "Component / Компонент"
+      label: "Компонент / Component"
       options:
-        - Backend
-        - Frontend
-        - Fullstack
-        - Infrastructure
-        - Database
-        - Security
+        - Серверная часть
+        - Клиентский интерфейс
+        - Клиентская и серверная части
+        - Инфраструктура
+        - База данных
+        - Безопасность
         - CI/CD
-        - AI Agents
-        - Integration
-        - Design System
-        - Documentation
-        - Other
+        - ИИ-агенты
+        - Интеграция
+        - Дизайн-система
+        - Документация
+        - Другое
     validations:
       required: true
 
   - type: textarea
     id: scope
     attributes:
-      label: "Scope of work / Объём работ"
+      label: "Объём работ / Scope of work"
       placeholder: |
-        - [ ] Task 1
-        - [ ] Task 2
+        - [ ] Задача 1
+        - [ ] Задача 2
     validations:
       required: true
 
   - type: textarea
     id: acceptance
     attributes:
-      label: "Acceptance criteria / Критерии готовности"
+      label: "Критерии готовности / Acceptance criteria"
     validations:
       required: true
 
   - type: textarea
     id: dependencies
     attributes:
-      label: "Dependencies / Зависимости"
+      label: "Зависимости / Dependencies"
 
   - type: textarea
     id: risks
     attributes:
-      label: "Risks and rollback / Риски и откат"
+      label: "Риски и откат / Risks and rollback"
 
   - type: dropdown
     id: execution
     attributes:
-      label: "Execution mode / Способ выполнения"
+      label: "Способ выполнения / Execution mode"
       options:
-        - Human
-        - AI-assisted
-        - AI agent with human approval
+        - Человек
+        - С помощью ИИ
+        - ИИ-агент с подтверждением человека
     validations:
       required: true

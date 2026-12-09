@@ -1,57 +1,62 @@
-name: "Documentation / Документация"
-description: "Improve documentation / Улучшить документацию"
+name: "Документация / Documentation"
+description: "Улучшить документацию / Improve documentation"
 title: "[DOCS] "
 body:
+  - type: markdown
+    attributes:
+      value: |
+        Заголовок и текст задачи заполняйте по-русски. Технические идентификаторы сохраняйте.
+
   - type: dropdown
     id: category
     attributes:
-      label: "Category / Категория"
+      label: "Категория / Category"
       options:
         - README
-        - Architecture
-        - API Documentation
-        - User Guide
-        - Runbook
-        - Roadmap
-        - Translation
-        - Other
+        - Архитектура
+        - Документация API
+        - Руководство пользователя
+        - Операционная инструкция
+        - Дорожная карта
+        - Перевод
+        - Другое
     validations:
       required: true
 
   - type: input
     id: location
     attributes:
-      label: "Document path / Путь к документу"
+      label: "Путь к документу / Document path"
 
   - type: textarea
     id: problem
     attributes:
-      label: "Description / Описание"
+      label: "Описание / Description"
     validations:
       required: true
 
   - type: textarea
     id: proposed
     attributes:
-      label: "Proposed changes / Предлагаемые изменения"
+      label: "Предлагаемые изменения / Proposed changes"
     validations:
       required: true
 
   - type: dropdown
     id: language
     attributes:
-      label: "Language / Язык"
+      label: "Язык / Language"
       options:
-        - English and Russian
-        - English
-        - Russian
+        - Русский и английский
+        - Английский
+        - Русский
       default: 0
 
   - type: textarea
     id: acceptance
     attributes:
-      label: "Acceptance criteria / Критерии готовности"
+      label: "Критерии готовности / Acceptance criteria"
       value: |
-        - [ ] Content is accurate / Содержание актуально
-        - [ ] EN/RU versions synchronized / Переводы синхронизированы
-        - [ ] Links verified / Ссылки проверены
+        - [ ] Содержание актуально / Content is accurate
+        - [ ] Переводы синхронизированы / EN/RU versions synchronized
+        - [ ] Ссылки проверены / Links verified

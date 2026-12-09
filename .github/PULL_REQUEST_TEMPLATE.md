@@ -1,55 +1,53 @@
-## Summary / Описание
+<!-- Заголовок и описание PR пишите по-русски. Сохраняйте имена API, пути и issue references. -->
+## Описание / Summary
 
-<!-- Describe the purpose of this change. -->
-<!-- Опишите цель изменения. -->
+<!-- Объясните конкретную проблему и результат изменения. Для сложной логики добавьте небольшую схему. -->
 
-## Related issues / Связанные задачи
+## Связанные задачи / Related issues
 
-<!-- Example: Closes #123 -->
+<!-- Например: Closes #123 -->
 
-## Type of change / Тип изменения
+## Доказательства / Evidence
 
-- [ ] Feature / Новая функциональность
-- [ ] Bug fix / Исправление ошибки
-- [ ] Refactoring / Рефакторинг
-- [ ] Documentation / Документация
-- [ ] Infrastructure / Инфраструктура
-- [ ] Security / Безопасность
-- [ ] Performance / Производительность
-- [ ] Maintenance / Обслуживание
-- [ ] Breaking change / Нарушение совместимости
+- До изменения:
+- После изменения:
+- Выполненные проверки и фактические результаты:
 
-## Changes / Изменения
+## Тип изменения / Type of change
 
-<!-- Describe the implementation. -->
+- [ ] Новая функциональность / Feature
+- [ ] Исправление ошибки / Bug fix
+- [ ] Рефакторинг / Refactoring
+- [ ] Документация / Documentation
+- [ ] Инфраструктура / Infrastructure
+- [ ] Безопасность / Security
+- [ ] Производительность / Performance
+- [ ] Обслуживание / Maintenance
+- [ ] Нарушение совместимости / Breaking change
 
-## Testing / Тестирование
+## Изменения / Changes
 
-<!-- Describe tests performed and their results. -->
+<!-- Опишите реализацию и существенные ограничения. -->
 
-## Security and privacy / Безопасность
+## Риск слияния / Merge Danger
 
-<!-- Describe security and privacy implications. -->
+- Обратимость изменения:
+- Область возможного влияния:
+- Развёртывание, миграции и откат:
+- Влияние на безопасность и конфиденциальность:
 
-## Deployment and rollback / Развёртывание и откат
+## Скриншоты / Screenshots
 
-<!-- Describe migrations, deployment steps, and rollback. -->
+<!-- Добавьте для изменений интерфейса. -->
 
-## Screenshots / Скриншоты
+## Контрольный список / Checklist
 
-<!-- Required for relevant user interface changes. -->
+- [ ] Я проверил изменения.
+- [ ] Необходимые проверки выполнены; их реальные результаты записаны выше.
+- [ ] Документация обновлена; русская и английская версии синхронизированы.
+- [ ] Секреты и конфиденциальные данные отсутствуют.
+- [ ] Зависимости и лицензии проверены.
+- [ ] Последствия для безопасности рассмотрены.
+- [ ] Изменения, созданные ИИ, проверены человеком, если применимо.
 
-## Checklist / Контрольный список
-
-- [ ] I have reviewed my changes / Я проверил изменения.
-- [ ] Relevant tests pass / Необходимые тесты проходят.
-- [ ] Documentation is updated / Документация обновлена.
-- [ ] EN/RU documentation is synchronized when applicable.
-- [ ] No secrets or confidential data are included.
-- [ ] Dependencies and licenses have been reviewed.
-- [ ] Security implications have been considered.
-- [ ] AI-generated changes have been reviewed by a human, if applicable.
-
-## Additional context / Дополнительная информация
-
-<!-- Add any other relevant information. -->
+## Дополнительная информация / Additional context
